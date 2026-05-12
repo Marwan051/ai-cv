@@ -5,6 +5,10 @@ import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
+  markdown: {
+    syntaxHighlight: "prism",
+  },
+
   security: {
     csp: {
       scriptDirective: {
