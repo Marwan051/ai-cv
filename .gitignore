@@ -22,3 +22,12 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# VS code folder
+.vscode
+
+# personal github reply example
+github_reply_examples/
+
+# cloudflare wrangler
+.wrangler
